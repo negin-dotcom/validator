@@ -2,6 +2,7 @@ from .combinators import all_of, any_of, check_length, none_of, not_, optional
 from .containers import is_dict, is_list, is_none, is_set, is_tuple
 from .custom import custom_validator
 from .json_schema import from_json_schema
+from .national_id import is_iranian_national_id
 from .numbers import (
     in_range,
     in_range_of,
@@ -62,4 +63,5 @@ __all__ = [
     "optional",
     "from_json_schema",
     "is_iranian_phone_number",
+    "is_iranian_national_id",
 ]
