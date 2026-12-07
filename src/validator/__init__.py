@@ -14,6 +14,7 @@ from .numbers import (
     is_number,
     is_positive,
 )
+from .phone_number import is_iranian_phone_number
 from .schema import Schema, validate
 from .strings import (
     is_alpha,
@@ -60,4 +61,5 @@ __all__ = [
     "custom_validator",
     "optional",
     "from_json_schema",
+    "is_iranian_phone_number",
 ]

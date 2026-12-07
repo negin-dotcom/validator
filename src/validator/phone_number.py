@@ -1,5 +1,14 @@
-def validate_iranian_phone_number(phone_number: str) -> bool:
+from typing import Any
+
+from validator._helpers import _require_type
+from validator.decorators import rule
+
+
+@rule("phone-number", "must be a valid Iranian phone number")
+def is_iranian_phone_number(phone_number: Any) -> bool:
     """Check whether the Iranian phone number has a valid format."""
+
+    _require_type(phone_number, str)
     
     phone_number = phone_number.strip().replace("-", "")
     phone_number = phone_number.replace("(", "")
