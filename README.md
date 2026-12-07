@@ -68,6 +68,11 @@ print(validate(data, schema))
 }
 ```
 
+# Iranian-specific Validators
+## The library provides validators for Iranian phone numbers and national IDs.
+
+<bold>Note:</bold>`is_iranian_phone_number` and `is_iranian_national_id` only check for structural validity. They do not verify whether a phone number is registered or whether a national ID has been issued to a person.
+
 Notes:
 - A `missing field` is reported as `is required`.
 - A value of the wrong type is reported as `has an invalid type`.
